@@ -30,10 +30,10 @@
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
     "@types/three": "^0.187.0",
-    "eslint": "^10.15.0",
-    "eslint-plugin-astro": "^3.2.1",
-    "sharp": "^0.35.5",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "sharp": "^0.35.6",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   }
 }
